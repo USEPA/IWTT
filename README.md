@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Industrial Wastewater Treatment Technology (IWTT) Database
 The Industrial Wastewater Treatment Technology Database provides technology performance data from conference proceedings, government reports, industry publications, and peer-reviewed journals. IWTT can be used for many purposes including:
  - investigating established and emerging treatment technologies
